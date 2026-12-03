@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privadesa · Seisazo</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem;
+    color: #2b2622; background: #fbf6ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f1eae1; background: #1d1a18; }
+    td, th { border-color: #3a332e !important; }
+  }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin-bottom: .25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.5rem; color: #1e5d63; }
+  h3 { font-size: 1.05rem; margin-top: 1.75rem; }
+  a { color: #1e5d63; }
+  @media (prefers-color-scheme: dark) { h2 { color: #7cc3c8; } a { color: #7cc3c8; } }
+  .fecha { opacity: .7; font-size: .9rem; }
+  .clave { border-inline-start: 4px solid #8c3e24; padding-block: .5rem; padding-inline: 1rem 0; margin: 1.5rem 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: start; padding: .6rem .5rem; border-bottom: 1px solid #dccfbd; vertical-align: top; }
+  th { font-weight: 600; }
+  code { background: rgba(127,127,127,.15); padding: .1rem .3rem; border-radius: 3px; font-size: .9em; }
+  footer { margin-top: 3rem; font-size: .9rem; opacity: .75; }
+</style>
+</head>
+<body>
+
+<h1>Política de privadesa</h1>
+<p class="fecha">Aplicació <strong>Seisazo</strong> (<code>com.jrsoft.parchis</code>) · Darrera actualització: 3 de desembre de 2026</p>
+
+<div class="clave">
+<p><strong>En una frase:</strong> Seisazo desa les teves partides, la teva configuració i les teves estadístiques al telèfon. No hi ha comptes ni servidors propis, i res d’això no surt del mòbil tret que juguis amb mòbils propers, comparteixis l’aplicació o desis una còpia. A banda d’això, només en surten les dades tècniques i publicitàries que recullen les biblioteques de Google, explicades més avall.</p>
+</div>
+
+<h2>Qui n’és el responsable</h2>
+<p>El responsable del tractament és <strong>JR Soft</strong>, nom comercial de <strong>Javier Román Sáez</strong>, desenvolupador de l’aplicació Seisazo. Pots contactar a <strong><a href="mailto:demual@gmail.com">demual@gmail.com</a></strong>.</p>
+
+<h2>El que aquesta aplicació NO fa</h2>
+<ul>
+  <li><strong>No hi ha registre, compte, usuari ni contrasenya.</strong> Mai no se’t demana un correu, un telèfon, el teu nom real ni la teva ubicació.</li>
+  <li><strong>No puja les teves partides.</strong> La partida a mitges, les estadístiques, els reptes del dia, la teva ratxa i la configuració es desen al telèfon. Aquesta aplicació no té servidors propis.</li>
+  <li><strong>No inclou eines pròpies d’analítica ni d’informes d’errors</strong> (ni Google Analytics, ni Firebase Analytics, ni Crashlytics). Les biblioteques de Google sí que envien les seves dades tècniques, explicades més avall.</li>
+  <li><strong>JR Soft no rep ni desa les teves dades (tret dels correus que ens enviïs) i no lliura a ningú llistes ni bases de dades amb elles.</strong> Per mostrar i mesurar anuncis, l’SDK d’anuncis de Google (AdMob) recull pel seu compte identificadors del dispositiu i altres dades tècniques i els envia a Google, tal com s’explica més avall. Algunes lleis de privadesa dels EUA consideren que deixar que l’SDK d’un tercer reculli aquestes dades per a publicitat personalitzada és «vendre» o «compartir» dades personals; si hi vius, t’hi pots oposar (vegeu «Residents als EUA»).</li>
+  <li><strong>No demana permís per fer servir</strong> la teva ubicació, el micròfon, la càmera, els teus contactes ni els teus fitxers. La còpia en un fitxer es desa i s’obre amb el selector de fitxers d’Android, i només el fitxer que tries tu.</li>
+  <li><strong>No hi ha compres, monedes, cofres, daus de pagament ni apostes.</strong> El joc és gratuït, i les victòries, els reptes i les ratxes no valen res fora del joc: no es compren, no es canvien i no s’hi guanyen premis.</li>
+  <li><strong>Les teves dades no s’inclouen a la còpia de seguretat d’Android al núvol de Google.</strong></li>
+</ul>
+
+<h2>Permisos</h2>
+<ul>
+  <li><strong>Dispositius propers</strong> (Bluetooth: cercar, anunciar i connectar; i dispositius Wi-Fi propers), a més de l’estat del Wi-Fi: només per jugar amb mòbils propers, a Android 13 o posterior. Es demanen quan entres en aquest mode, mai en obrir l’aplicació. Estan marcats perquè Android no els faci servir per saber on ets, i l’aplicació no té cap permís d’ubicació.</li>
+  <li>Internet, estat de la xarxa i identificador de publicitat (<code>AD_ID</code> i els permisos dels serveis de publicitat d’Android), que necessita la publicitat (vegeu més avall).</li>
+  <li>Els que hi afegeixen pel seu compte les biblioteques de Google (<code>WAKE_LOCK</code> i <code>FOREGROUND_SERVICE</code>), que no donen accés a cap dada teva.</li>
+  <li>Els sons i la vibració no necessiten cap permís.</li>
+</ul>
+
+<h2>Jugar amb mòbils propers</h2>
+<p>Per jugar amb mòbils propers es fan servir el Bluetooth i el Wi-Fi; només viatgen el sobrenom i les jugades (amb les dades tècniques que necessita la partida), i no surten de la xarxa local. En detall:</p>
+<ul>
+  <li>Fa servir Google Nearby Connections, dels serveis de Google Play. Connecta els mòbils directament, per Bluetooth o per Wi-Fi, sense passar per internet ni per servidors, i la connexió va xifrada. Una partida pot tenir fins a quatre mòbils: un la crea i els altres s’hi uneixen.</li>
+  <li><strong>El teu sobrenom</strong> el tries tu i pot ser qualsevol; no cal que sigui el teu nom. Mentre crees o busques una partida, el veu qualsevol mòbil proper que tingui Seisazo obert buscant partida. Mai no es fa servir el nom del mòbil ni el del teu compte.</li>
+  <li>Un cop connectats, els mòbils de la partida s’intercanvien:
+    <ul>
+      <li>el sobrenom;</li>
+      <li>un identificador aleatori de jugador, que crea l’aplicació i desa al teu mòbil per reconèixer-te si la connexió es talla (no és el del mòbil ni el del teu compte);</li>
+      <li>la versió de l’aplicació;</li>
+      <li>les jugades, els números amb què els mòbils tiren els daus entre tots (per poder-los comprovar) i les propostes, com ara la revenja o deixar la partida.</li>
+    </ul>
+  </li>
+  <li>Els altres jugadors veuen el teu sobrenom i la partida. Per poder tornar a ajuntar-vos si una partida es talla, cada mòbil desa els sobrenoms dels altres i aquella partida fins que s’acaba o decideixes oblidar-la.</li>
+  <li>Els serveis de Google Play poden enviar a Google, pel seu compte, estadístiques tècniques de la connexió, sense el teu sobrenom ni les teves jugades: quant triga a trobar els altres mòbils i a connectar, si la connexió és fiable, i el model del mòbil, el país, la versió d’Android i el nom de l’aplicació. Google les fa servir per millorar el servei, segons la seva política, i les pots desactivar a la configuració de Google del mòbil (ús i diagnòstic).</li>
+</ul>
+
+<h2>Dades que es queden només al telèfon</h2>
+<p>Aquesta informació es desa a l’emmagatzematge privat de l’aplicació. Desapareix si desinstal·les l’aplicació o si n’esborres les dades des de la configuració d’Android.</p>
+<ul>
+  <li>La partida a mitges, amb les seves jugades i el que cal per a «Comprovar els daus».</li>
+  <li>Les teves estadístiques: partides, victòries i ratxes per joc, variant, mode i nivell, i el repartiment dels daus.</li>
+  <li>Els reptes del dia que has fet i la teva ratxa.</li>
+  <li>La teva configuració: el mode senzill, l’aparença (estil, dau, números a les caselles i «Colors del mòbil»), la de la partida (so, vibració, velocitat de la màquina, reduir les animacions, mà esquerra, confirmar la jugada i moure sol el que és forçat) i si ja has vist la benvinguda.</li>
+  <li>El teu sobrenom per jugar amb mòbils propers, el teu identificador aleatori de jugador i, si es va tallar una partida amb mòbils propers, els sobrenoms dels altres i aquella partida.</li>
+  <li>La data en què l’aplicació et va demanar una valoració per darrera vegada, per no tornar-ho a fer abans d’hora.</li>
+  <li>La teva elecció sobre els anuncis, que el formulari de consentiment de Google desa al telèfon per no tornar-te-la a preguntar.</li>
+</ul>
+
+<h3>Còpies de seguretat i canvi de mòbil</h3>
+<p>La còpia de seguretat d’Android al núvol (la del teu compte de Google) està desactivada per a les dades d’aquesta aplicació: no se’n puja cap. Android sí que desa al teu compte la llista de les aplicacions que tenies instal·lades, per tornar-les a instal·lar, però aquesta llista la gestiona Google i no porta dades de l’aplicació.</p>
+<p>Si en configurar un mòbil nou hi copies les dades directament des de l’antic, amb cable o sense, les dades de l’aplicació poden passar al mòbil nou. Aquest traspàs el demanes tu i el fa Android, amb la seva eina o amb la del fabricant del mòbil i amb les seves pròpies condicions. Segons la documentació d’Android, va d’un mòbil a l’altre sense passar per servidors. En cap cas no passa pels nostres: JR Soft no rep res.</p>
+<p>Que es faci depèn de la versió d’Android i del fabricant (a Android 8 o anterior no es fa), així que no ho podem garantir. Si configures el mòbil nou des de la còpia del teu compte de Google, sense l’antic, les dades d’aquesta aplicació no tornen, perquè no són en aquesta còpia. Per no dependre’n, pots desar tu mateix una còpia en un fitxer (vegeu més avall). La teva elecció sobre els anuncis no es traspassa: al mòbil nou l’aplicació te la tornarà a demanar.</p>
+
+<h2>El que decideixes compartir tu</h2>
+<ul>
+  <li><strong>Compartir l’aplicació.</strong> «Comparteix l’aplicació» obre la pantalla de compartir d’Android amb un text i l’enllaç de Seisazo a Google Play. L’enllaç porta un paràmetre que només indica que ve de compartir l’aplicació, sense cap dada teva. El rep l’aplicació que triïs (missatgeria, xarxes, correu…), i des d’aquell moment el tracta ella, amb les seves condicions.</li>
+  <li><strong>Còpia de seguretat en un fitxer.</strong> Pots desar una còpia de les teves dades de Seisazo (com ara la partida a mitges, les estadístiques, els reptes i la configuració) en un fitxer (<code>seisazo-AAAA-MM-DD.json</code>), on triïs, amb el selector de fitxers d’Android. Si aquesta carpeta se sincronitza amb un núvol (per exemple, Google Drive), ho fa el servei que vas triar, amb les seves condicions. En recuperar una còpia, l’aplicació llegeix només el fitxer que tries i el carrega sencer o no en carrega res: si no és una còpia vàlida de Seisazo, no canvia res.</li>
+  <li><strong>Escriure’ns.</strong> Si ens escrius a l’adreça de contacte, rebem la teva adreça de correu i el que ens expliquis. Ho fem servir només per respondre’t i esborrem el missatge quan l’assumpte està resolt i, com a molt, un any després de rebre’l.</li>
+</ul>
+
+<h2>Dades que sí que surten del telèfon</h2>
+
+<h3>Publicitat: Google AdMob</h3>
+<p>L’aplicació és gratuïta i es manté amb un anunci discret de Google AdMob: un bàner, en silenci, al peu d’algunes pantalles fora de la partida. Mai no hi ha anuncis al tauler, durant la partida, a la sala dels mòbils propers, a l’escola, a «Comprovar els daus», a la configuració ni a pantalla completa. Les peticions d’anuncis no porten res de les teves partides.</p>
+<p>Com qualsevol aplicació amb AdMob, l’SDK de Google recull l’identificador de publicitat d’Android (el pots restablir o esborrar a Configuració d’Android → Google → Anuncis), l’identificador del conjunt d’aplicacions (app set ID), la teva adreça IP (de la qual es dedueix una ubicació aproximada), les interaccions amb l’aplicació i amb els anuncis i dades de diagnòstic, com ara errors i rendiment. Google les fa servir per servir i mesurar la publicitat, per a estadístiques i per prevenir fraus, segons la seva pròpia política. L’aplicació demana a Google anuncis aptes com a molt per a adolescents.</p>
+<p>Abans de carregar l’SDK d’anuncis, l’aplicació consulta l’eina de consentiment de Google (la Plataforma de Missatges per a Usuaris, UMP). A l’Espai Econòmic Europeu, el Regne Unit i Suïssa, et mostra el formulari de consentiment de Google abans de servir publicitat personalitzada, i només la veuràs si dones el teu consentiment. Pots canviar la teva elecció quan vulguis a <strong>Configuració → «Opcions de privadesa dels anuncis»</strong>. Si la rebutges, veuràs publicitat no personalitzada (o limitada, sense identificadors, si tampoc no acceptes l’ús de l’emmagatzematge) i l’aplicació funciona exactament igual.</p>
+<p>El missatge de consentiment dels anuncis el mostra Google amb un text comú a tots els seus socis publicitaris, i per això esmenta la geolocalització precisa. Segons Google, el seu SDK d’anuncis només fa servir la ubicació aproximada que es dedueix de l’adreça IP, i aquesta aplicació no li passa cap ubicació. Pots rebutjar aquest ús a «Gestiona les opcions».</p>
+<p>Com fa servir Google la informació de les aplicacions que utilitzen els seus serveis: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+
+<h3>Valoracions i Google Play</h3>
+<p>De tant en tant, després de guanyar una partida i com a molt una vegada cada 120 dies, l’aplicació et pot demanar una valoració amb la finestra oficial de Google Play, que gestiona Google. «Valora l’app» i «Més aplicacions de JR Soft» obren Google Play. Per mostrar-te només les aplicacions disponibles al teu país, «Més aplicacions de JR Soft» mira al telèfon el país de la targeta SIM o el de la regió del sistema, sense demanar cap permís; aquesta dada no surt del mòbil. Els seus enllaços a Google Play porten un paràmetre que només indica que provenen de Seisazo, sense cap dada teva.</p>
+
+<h3>Adreça IP</h3>
+<p>Com en qualsevol aplicació que es connecta a internet, els serveis de Google esmentats reben la teva adreça IP en connectar-s’hi. Aquesta aplicació no té servidors propis, així que no desa registres de cap mena.</p>
+
+<h2>Tercers implicats</h2>
+<table>
+  <tr><th>Servei</th><th>Per a què</th><th>La seva política</th></tr>
+  <tr><td>Google AdMob</td><td>Publicitat</td><td><a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></td></tr>
+  <tr><td>Google Play i serveis de Google Play (Nearby Connections)</td><td>Valoracions i enllaços a la botiga; jugar amb mòbils propers</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+  <tr><td>GitHub Pages (GitHub, Inc.)</td><td>Serveix aquesta política</td><td><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></td></tr>
+  <tr><td>Les aplicacions que triïs</td><td>Només quan comparteixes l’aplicació, deses una còpia o ens escrius (missatgeria, correu, núvol)</td><td>La de cada aplicació</td></tr>
+</table>
+
+<h2>Transferències internacionals</h2>
+<p>Google LLC i GitHub, Inc. poden tractar aquestes dades als Estats Units i altres països. Totes dues estan adherides al Marc de Privadesa de Dades UE-EUA (decisió d’adequació de la Comissió Europea de 10 de juliol de 2023) i fan servir clàusules contractuals tipus quan cal: <a href="https://policies.google.com/privacy/frameworks">policies.google.com/privacy/frameworks</a>. El correu de contacte també és un servei de Google (Gmail).</p>
+
+<h2>Base legal i conservació</h2>
+<p><strong>Base jurídica.</strong> El que es processa al telèfon no arriba a JR Soft: les teves partides, les teves estadístiques i el joc amb mòbils propers funcionen perquè tu ho demanes al joc (art. 6.1.b RGPD). Per al que sí que en surt:</p>
+<ul>
+  <li>Publicitat personalitzada i ús de l’emmagatzematge del dispositiu amb finalitats publicitàries a l’EEE, el Regne Unit i Suïssa: el teu consentiment, que dones o negues al formulari de Google i pots retirar a Configuració → «Opcions de privadesa dels anuncis» (art. 6.1.a RGPD i art. 22.2 LSSI-CE).</li>
+  <li>Publicitat no personalitzada, la seva mesura, els registres tècnics i la prevenció del frau: l’interès legítim a finançar una aplicació gratuïta, que funcioni bé i protegir-la del frau (art. 6.1.f RGPD).</li>
+  <li>Si ens escrius: l’interès legítim a respondre’t i resoldre el que ens expliques (art. 6.1.f RGPD).</li>
+</ul>
+<p>Google tracta les dades d’AdMob i dels serveis de Google Play com a responsable independent, amb les seves pròpies polítiques.</p>
+<p>Les dades que es desen al telèfon hi romanen fins que les esborres, desinstal·les l’aplicació o n’esborres les dades. Aquesta aplicació no conserva cap dada fora del telèfon, tret dels missatges que ens envies, que s’esborren quan l’assumpte està resolt i, com a molt, un any després de rebre’ls; Google conserva les seves segons les seves polítiques.</p>
+
+<h2 id="seguridad">Seguretat</h2>
+<p>El que desa l’aplicació és al seu emmagatzematge privat, on Android no deixa entrar altres aplicacions, i no es puja a la còpia de seguretat al núvol. L’aplicació no té servidors ni comptes propis que puguin patir una filtració. La partida amb mòbils propers va xifrada d’un mòbil a l’altre, i ningú no s’hi uneix sense que ho accepti qui crea la partida; els dos mòbils mostren el mateix codi de 4 xifres per comprovar que sou vosaltres. La còpia en un fitxer es desa només on tu tries i no porta contrasenya, així que guarda-la en un lloc de confiança. Les connexions de l’SDK d’anuncis de Google van xifrades (HTTPS). Els missatges que ens envies es desen en un compte de correu al qual només accedeix JR Soft, i s’esborren en els terminis indicats més amunt.</p>
+
+<h2>Els teus drets</h2>
+<p>Si resideixes a la Unió Europea, l’RGPD i la Llei orgànica 3/2018 (LOPDGDD) et reconeixen els drets d’accés, rectificació, supressió, limitació, portabilitat i oposició. A la pràctica, aquesta aplicació no desa cap dada teva fora del telèfon tret dels missatges que ens envies (per a aquests, escriu-nos a l’adreça de contacte); les dades d’AdMob i dels serveis de Google Play les tracta Google, davant de qui pots exercir els teus drets (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). Per al que és al telèfon:</p>
+<ul>
+  <li><strong>Accés i portabilitat:</strong> desa una còpia en un fitxer des de l’aplicació.</li>
+  <li><strong>Supressió:</strong> esborra les dades de l’aplicació des de la configuració d’Android o desinstal·la-la. No cal demanar res a ningú.</li>
+  <li><strong>Oposició i retirada del consentiment:</strong> canvia la teva elecció de publicitat a Configuració → «Opcions de privadesa dels anuncis». Per jugar amb mòbils propers, treu el permís «Dispositius propers» a la configuració d’Android.</li>
+</ul>
+<p>També pots escriure a l’adreça de contacte o presentar una reclamació davant l’<a href="https://www.aepd.es">Agència Espanyola de Protecció de Dades</a> o davant l’autoritat de protecció de dades del teu país.</p>
+
+<h2>Residents als EUA</h2>
+<p>Si vius en un estat dels EUA amb llei de privadesa pròpia (per exemple, Califòrnia, Colorado, Connecticut, Texas o Virgínia), tens dret a demanar que les teves dades personals no es venguin ni es comparteixin per a publicitat dirigida. Ho pots fer a l’aplicació: Configuració → «Opcions de privadesa dels anuncis» → «No venguis ni comparteixis les meves dades» (si el telèfon no està en català, «Don’t sell or share my data»). Des d’aleshores només veuràs anuncis no personalitzats. L’aplicació no envia dades sensibles a ningú; les teves partides es queden al telèfon (i, si jugues amb mòbils propers, als d’aquella partida). Per als anuncis, l’SDK de Google fa servir identificadors del dispositiu i una ubicació aproximada (a nivell de ciutat). Per a qualsevol altra petició sobre les teves dades, escriu-nos a <a href="mailto:demual@gmail.com">demual@gmail.com</a>.</p>
+
+<h2>Residents al Brasil</h2>
+<p>Si vius al Brasil, la Llei general de protecció de dades (LGPD, Llei 13.709/2018) et reconeix els drets de confirmació i accés, correcció, anonimització, bloqueig o eliminació, portabilitat, informació sobre amb qui es comparteixen les teves dades i sobre la possibilitat de no donar el teu consentiment, i retirada del consentiment (art. 18). Les bases legals són les descrites a «Base legal i conservació»: el teu consentiment per a la publicitat personalitzada (art. 7, I) i l’interès legítim per a la resta (art. 7, IX). Les dades d’AdMob i dels serveis de Google Play es poden tractar fora del Brasil, amb les garanties descrites a «Transferències internacionals» (art. 33). Com a la resta del món, aquesta aplicació no desa cap dada teva fora del telèfon tret dels missatges que ens envies; per a qualsevol petició, escriu-nos a <a href="mailto:demual@gmail.com">demual@gmail.com</a>. També pots reclamar davant l’Autoritat Nacional de Protecció de Dades (ANPD).</p>
+
+<h2>Menors</h2>
+<p>Seisazo no està adreçada a menors de 16 anys. No recollim conscientment dades de menors de 16 anys; les dades tècniques que envien AdMob i els serveis de Google Play són les descrites més amunt.</p>
+
+<h2>Canvis en aquesta política</h2>
+<p>Si aquesta política canvia de manera substancial, es publicarà la versió nova en aquesta mateixa adreça amb una data d’actualització diferent. La pots obrir sempre des de la configuració de l’aplicació.</p>
+
+<h2>Llicències</h2>
+<p>Seisazo fa servir biblioteques de codi obert, com Flutter, biblioteques de Google i les lletres Fraunces, Outfit i Patrick Hand (llicència SIL Open Font License 1.1). El tauler, les fitxes, els daus i els efectes de so són propis de JR Soft; els sons es publiquen amb la llicència CC0 1.0. Les biblioteques que fa servir, amb les seves llicències, són a la configuració de l’aplicació.</p>
+
+<footer>
+<p>Seisazo · JR Soft (Javier Román Sáez) · <code>com.jrsoft.parchis</code> · Contacte: <strong><a href="mailto:demual@gmail.com">demual@gmail.com</a></strong> · <a href="index.html#idiomas">Altres idiomes</a></p>
+</footer>
+
+</body>
+</html>

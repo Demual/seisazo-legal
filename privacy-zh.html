@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · Seisazo</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem;
+    color: #2b2622; background: #fbf6ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f1eae1; background: #1d1a18; }
+    td, th { border-color: #3a332e !important; }
+  }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin-bottom: .25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.5rem; color: #1e5d63; }
+  h3 { font-size: 1.05rem; margin-top: 1.75rem; }
+  a { color: #1e5d63; }
+  @media (prefers-color-scheme: dark) { h2 { color: #7cc3c8; } a { color: #7cc3c8; } }
+  .fecha { opacity: .7; font-size: .9rem; }
+  .clave { border-inline-start: 4px solid #8c3e24; padding-block: .5rem; padding-inline: 1rem 0; margin: 1.5rem 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: start; padding: .6rem .5rem; border-bottom: 1px solid #dccfbd; vertical-align: top; }
+  th { font-weight: 600; }
+  code { background: rgba(127,127,127,.15); padding: .1rem .3rem; border-radius: 3px; font-size: .9em; }
+  footer { margin-top: 3rem; font-size: .9rem; opacity: .75; }
+</style>
+</head>
+<body>
+
+<h1>隐私政策</h1>
+<p class="fecha">应用 <strong>Seisazo</strong>（<code>com.jrsoft.parchis</code>）· 最后更新：2026年12月3日</p>
+
+<div class="clave">
+<p><strong>一句话概括：</strong>Seisazo 把你的对局、设置和统计数据保存在你的手机上。没有账号，也没有自己的服务器；除非你与附近的手机一起玩、分享应用或保存备份，这些内容都不会离开手机。除此之外，发送出去的只有 Google 的库收集的技术数据和广告数据，详见下文。</p>
+</div>
+
+<h2>数据控制者</h2>
+<p>数据控制者是 Seisazo 应用的开发者 <strong>JR Soft</strong>（<strong>Javier Román Sáez</strong> 的商号）。联系方式：<strong><a href="mailto:demual@gmail.com">demual@gmail.com</a></strong>。</p>
+
+<h2>本应用不会做的事</h2>
+<ul>
+  <li><strong>没有注册、账号、用户名或密码。</strong>绝不会要求你提供邮箱、电话、真实姓名或位置。</li>
+  <li><strong>不会上传你的对局。</strong>未完成的对局、统计数据、每日挑战、连续纪录和设置都保存在你的手机上。本应用没有自己的服务器。</li>
+  <li><strong>不包含自有的分析或崩溃报告工具</strong>（没有 Google Analytics，没有 Firebase Analytics，也没有 Crashlytics）。Google 的库确实会发送其技术数据，详见下文。</li>
+  <li><strong>JR Soft 不会接收或保存你的数据（你发给我们的邮件除外），也不会把包含这些数据的名单或数据库交给任何人。</strong>为了展示和衡量广告，Google 的广告 SDK（AdMob）会自行收集设备标识符和其他技术数据并发送给 Google，详见下文。美国的一些隐私法律认为，允许第三方的 SDK 为个性化广告收集这些数据属于“出售”或“共享”个人数据；如果你住在那里，可以选择退出（见“美国居民”）。</li>
+  <li><strong>不会请求使用</strong>你的位置、麦克风、相机、通讯录或文件的权限。备份文件通过 Android 的文件选择器保存和打开，且仅限你自己选择的那个文件。</li>
+  <li><strong>没有购买、金币、宝箱、付费骰子或赌博。</strong>游戏是免费的，胜局、挑战和连续纪录在游戏之外毫无价值：既不能购买，也不能兑换，更不能用来赢取奖品。</li>
+  <li><strong>你的数据不会包含在保存到 Google 云端的 Android 备份中。</strong></li>
+</ul>
+
+<h2>权限</h2>
+<ul>
+  <li><strong>附近的设备</strong>（蓝牙：扫描、广播和连接；以及附近的 Wi-Fi 设备），以及 Wi-Fi 状态：仅用于与附近的手机一起玩，且仅限 Android 13 或更高版本。只在你进入该模式时请求，绝不会在打开应用时请求。这些权限已作标记，使 Android 不会用它们来确定你的位置，而且本应用没有任何位置权限。</li>
+  <li>互联网、网络状态和广告 ID（<code>AD_ID</code> 以及 Android 广告服务的相关权限），供广告使用（见下文）。</li>
+  <li>Google 的库自行添加的权限（<code>WAKE_LOCK</code> 和 <code>FOREGROUND_SERVICE</code>），它们不会让应用访问你的任何数据。</li>
+  <li>声音和振动不需要任何权限。</li>
+</ul>
+
+<h2>与附近的手机一起玩</h2>
+<p>与附近的手机一起玩时会使用蓝牙和 Wi-Fi；传输的只有昵称和走棋（以及对局所需的技术数据），并且这些数据不会离开本地网络。具体如下：</p>
+<ul>
+  <li>使用 Google Play 服务中的 Google Nearby Connections。它通过蓝牙或 Wi-Fi 直接连接各部手机，不经过互联网，也不经过任何服务器，而且连接是加密的。一局最多可以有四部手机：一部创建对局，其他手机加入。</li>
+  <li><strong>你的昵称</strong>由你自己选择，可以随意填写，不必是你的名字。在你创建或查找对局时，附近任何打开了 Seisazo 并正在查找对局的手机都能看到它。绝不会使用手机的名称或你账号的名称。</li>
+  <li>连接之后，对局中的各部手机会交换：
+    <ul>
+      <li>昵称；</li>
+      <li>一个随机玩家标识符，由应用生成并保存在你的手机上，用于在连接中断时认出你（它不是手机的标识符，也不是你账号的标识符）；</li>
+      <li>应用的版本；</li>
+      <li>走棋、各部手机共同掷骰子所用的数字（以便之后验证），以及各种提议，例如再来一局或离开对局。</li>
+    </ul>
+  </li>
+  <li>其他玩家能看到你的昵称和对局。为了在对局中断后能再次相聚，每部手机都会保存其他玩家的昵称和该对局，直到对局结束或你决定忘掉它。</li>
+  <li>Google Play 服务可能会自行向 Google 发送连接的技术统计数据，其中不含你的昵称和走棋：找到其他手机和建立连接所需的时间、连接是否可靠，以及手机型号、国家/地区、Android 版本和应用名称。Google 按其政策将这些数据用于改进服务，你可以在手机的 Google 设置中关闭它们（使用情况和诊断）。</li>
+</ul>
+
+<h2>只保留在你手机上的数据</h2>
+<p>以下信息保存在应用的私有存储空间中。卸载应用或在 Android 设置中清除应用数据后，这些信息就会消失。</p>
+<ul>
+  <li>未完成的对局，包括其中的走棋和“验证骰子”所需的数据。</li>
+  <li>你的统计数据：按游戏、变体、模式和难度统计的局数、胜局和连胜，以及骰子点数的分布。</li>
+  <li>你完成过的每日挑战和你的连续纪录。</li>
+  <li>你的设置：简易模式、外观（风格、骰子、格子上的数字和“手机配色”）、对局设置（声音、振动、电脑速度、减少动画、左手模式、确认走棋和自动走唯一一步），以及你是否已经看过欢迎页面。</li>
+  <li>你与附近的手机一起玩时使用的昵称、你的随机玩家标识符，以及（如果与附近手机的对局曾中断）其他玩家的昵称和该对局。</li>
+  <li>应用上次请你评分的日期，以免过早再次询问。</li>
+  <li>你对广告所做的选择，由 Google 的同意表单保存在手机上，以免再次询问你。</li>
+</ul>
+
+<h3>备份和更换手机</h3>
+<p>本应用的数据已关闭 Android 云端备份（即你的 Google 账号中的备份）：不会上传任何数据。Android 会在你的账号中保存你曾安装的应用列表，以便重新安装，但该列表由 Google 管理，不包含本应用的数据。</p>
+<p>如果你在设置新手机时直接从旧手机复制数据（无论是否使用数据线），本应用的数据可能会转移到新手机。这次转移由你发起，由 Android 使用其自带工具或手机厂商的工具完成，并适用它们自己的条款。根据 Android 的文档，数据直接从一部手机传到另一部手机，不经过服务器。无论如何都不会经过我们的服务器：JR Soft 不会收到任何数据。</p>
+<p>能否转移取决于 Android 版本和手机厂商（Android 8 或更早版本不会转移），因此我们无法保证。如果你在没有旧手机的情况下，通过 Google 账号的备份设置新手机，本应用的数据不会恢复，因为它们不在该备份中。为了不依赖这一点，你可以自己把数据保存为备份文件（见下文）。你对广告所做的选择不会转移：在新手机上，应用会再次询问你。</p>
+
+<h2>由你决定分享的内容</h2>
+<ul>
+  <li><strong>分享应用。</strong>“分享应用”会打开 Android 的分享界面，附带一段文字和 Seisazo 在 Google Play 上的链接。该链接带有一个参数，只表明它来自分享应用，不包含你的任何数据。接收它的是你选择的应用（即时通讯、社交网络、邮件……），从那一刻起由该应用按其自身条款处理。</li>
+  <li><strong>将备份保存为文件。</strong>你可以通过 Android 的文件选择器，把 Seisazo 数据的备份（例如未完成的对局、统计数据、每日挑战和设置）保存为一个文件（<code>seisazo-AAAA-MM-DD.json</code>），放在你选择的位置。如果该文件夹与云端同步（例如 Google 云端硬盘），同步由你选择的服务按其条款进行。恢复备份时，应用只读取你选择的文件，并且要么完整载入，要么什么都不载入：如果它不是有效的 Seisazo 备份，就不会做任何更改。</li>
+  <li><strong>联系我们。</strong>如果你写信到联系邮箱，我们会收到你的邮箱地址和你告诉我们的内容。我们仅将其用于回复你，并会在事情解决后删除这封邮件，最迟在收到后一年内删除。</li>
+</ul>
+
+<h2>会离开手机的数据</h2>
+
+<h3>广告：Google AdMob</h3>
+<p>本应用免费，依靠一条低调的 Google AdMob 广告维持运营：一个静音的横幅广告，只出现在对局之外的部分页面底部。棋盘上、对局过程中、与附近手机联机的大厅中、学校中、“验证骰子”中和设置中绝不会出现广告，也没有全屏广告。广告请求中不包含你对局中的任何内容。</p>
+<p>与所有使用 AdMob 的应用一样，Google 的 SDK 会收集 Android 广告 ID（你可以在 Android 设置 → Google → 广告中重置或删除）、应用组 ID（app set ID）、你的 IP 地址（可据此推断大致位置）、与应用和广告的互动以及诊断数据（例如崩溃和性能）。Google 根据其自身政策，将这些数据用于投放和衡量广告、统计分析和防范欺诈。本应用要求 Google 投放最高适合青少年的广告。</p>
+<p>在加载广告 SDK 之前，本应用会先询问 Google 的同意工具（用户消息平台，UMP）。在欧洲经济区、英国和瑞士，本应用会在投放个性化广告之前显示 Google 的同意表单，只有在你同意后才会看到个性化广告。你可以随时在<strong>设置 → “广告隐私选项”</strong>中更改你的选择。如果拒绝，你会看到非个性化广告（如果你也不同意使用存储空间，则会看到不使用标识符的受限广告），应用的功能完全不受影响。</p>
+<p>广告同意消息由 Google 显示，其文字对 Google 的所有广告合作伙伴都相同，因此会提到精确地理位置。据 Google 称，其广告 SDK 只使用根据 IP 地址推断出的大致位置，而本应用不会向它提供任何位置信息。你可以在“管理选项”中拒绝这种使用。</p>
+<p>Google 如何使用来自采用其服务的应用的信息：<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>。</p>
+
+<h3>评分和 Google Play</h3>
+<p>在你赢得一局之后，本应用偶尔可能会通过 Google Play 的官方窗口请你评分，最多每 120 天一次，该窗口由 Google 管理。“给应用评分”和“JR Soft 的更多应用”会打开 Google Play。为了只向你显示你所在国家/地区可用的应用，“JR Soft 的更多应用”会在手机上读取 SIM 卡所属国家或系统地区，无需任何权限；该信息不会离开手机。它指向 Google Play 的链接带有一个参数，只表明链接来自 Seisazo，不包含你的任何数据。</p>
+
+<h3>IP 地址</h3>
+<p>与任何联网的应用一样，上述 Google 服务在连接时会收到你的 IP 地址。本应用没有自己的服务器，因此不保存任何形式的日志。</p>
+
+<h2>涉及的第三方</h2>
+<table>
+  <tr><th>服务</th><th>用途</th><th>其隐私政策</th></tr>
+  <tr><td>Google AdMob</td><td>广告</td><td><a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></td></tr>
+  <tr><td>Google Play 和 Google Play 服务（Nearby Connections）</td><td>评分和指向应用商店的链接；与附近的手机一起玩</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+  <tr><td>GitHub Pages（GitHub, Inc.）</td><td>提供本政策页面</td><td><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></td></tr>
+  <tr><td>你选择的应用</td><td>仅在你分享应用、保存备份或写信给我们时（即时通讯、邮件、云端）</td><td>各应用自己的政策</td></tr>
+</table>
+
+<h2>国际数据传输</h2>
+<p>Google LLC 和 GitHub, Inc. 可能会在美国和其他国家/地区处理这些数据。两者都已加入欧盟-美国数据隐私框架（欧盟委员会于2023年7月10日作出的充分性决定），并在需要时采用标准合同条款：<a href="https://policies.google.com/privacy/frameworks">policies.google.com/privacy/frameworks</a>。联系邮箱同样是 Google 的服务（Gmail）。</p>
+
+<h2>法律依据和保留期限</h2>
+<p><strong>法律依据。</strong>在你手机上处理的内容不会到达 JR Soft：你的对局、统计数据以及与附近的手机一起玩之所以运行，是因为你要求游戏这样做（GDPR 第 6.1.b 条）。对于确实离开手机的数据：</p>
+<ul>
+  <li>在欧洲经济区、英国和瑞士的个性化广告，以及出于广告目的使用设备存储空间：依据你的同意，你在 Google 的表单中给予或拒绝同意，并可在设置 → “广告隐私选项”中撤回（GDPR 第 6.1.a 条和 LSSI-CE 第 22.2 条）。</li>
+  <li>非个性化广告及其效果衡量、技术日志和防范欺诈：依据为免费应用提供资金、确保其正常运行并保护其免受欺诈的正当利益（GDPR 第 6.1.f 条）。</li>
+  <li>如果你写信给我们：依据回复你并解决你所反映问题的正当利益（GDPR 第 6.1.f 条）。</li>
+</ul>
+<p>Google 作为独立的数据控制者，按其自身政策处理 AdMob 和 Google Play 服务的数据。</p>
+<p>保存在手机上的数据会一直保留，直到你删除它们、卸载应用或清除应用数据。除你发给我们的消息（事情解决后即删除，最迟在收到后一年内删除）外，本应用不会在你的手机之外保留任何数据；Google 按其政策保留其收集的数据。</p>
+
+<h2 id="seguridad">安全</h2>
+<p>应用保存的内容存放在它的私有存储空间中，Android 不允许其他应用进入，而且不会上传到云端备份。本应用没有可能发生数据泄露的自有服务器或账户。与附近手机的对局在手机之间加密传输，未经创建对局的人接受，任何人都无法加入；双方的手机会显示同一个 4 位数代码，用来确认连接的正是你们。备份文件只会保存在你选择的位置，并且没有密码，所以请把它放在你信任的地方。Google 广告 SDK 的连接经过加密（HTTPS）。你发给我们的消息保存在只有 JR Soft 能访问的电子邮件账户中，并会在上述期限内删除。</p>
+
+<h2>你的权利</h2>
+<p>如果你居住在欧盟，《通用数据保护条例》（GDPR）和西班牙第 3/2018 号组织法（LOPDGDD）赋予你访问、更正、删除、限制处理、数据可携和反对的权利。实际上，除你发给我们的消息外（关于这些消息，请写信到联系邮箱），本应用不会在你的手机之外保存你的任何数据；AdMob 和 Google Play 服务的数据由 Google 处理，你可以向 Google 行使你的权利（<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>）。对于你手机上的内容：</p>
+<ul>
+  <li><strong>访问和数据可携：</strong>在应用中把备份保存为文件。</li>
+  <li><strong>删除：</strong>在 Android 设置中清除应用数据，或卸载应用。无需向任何人提出申请。</li>
+  <li><strong>反对和撤回同意：</strong>在设置 → “广告隐私选项”中更改你的广告选择。对于与附近的手机一起玩，请在 Android 设置中撤销“附近的设备”权限。</li>
+</ul>
+<p>你也可以写信到上述联系邮箱，或向<a href="https://www.aepd.es">西班牙数据保护局（Agencia Española de Protección de Datos）</a>或你所在国家的数据保护机构投诉。</p>
+
+<h2>美国居民</h2>
+<p>如果你居住在有自己隐私法律的美国州（例如加利福尼亚州、科罗拉多州、康涅狄格州、得克萨斯州或弗吉尼亚州），你有权要求不出售你的个人数据，也不将其共享用于定向广告。你可以在应用中操作：设置 → “广告隐私选项” → “Don’t sell or share my data”（即“不出售或共享我的数据”）。此后你只会看到非个性化广告。本应用不会向任何人发送敏感数据；你的对局会留在你的手机上（如果你与附近的手机一起玩，也会留在那局的各部手机上）。为了投放广告，Google 的 SDK 会使用设备标识符和大致位置（城市级别）。如对你的数据有其他任何请求，请发送邮件至 <a href="mailto:demual@gmail.com">demual@gmail.com</a>。</p>
+
+<h2>巴西居民</h2>
+<p>如果你居住在巴西，巴西《通用数据保护法》（LGPD，第 13.709/2018 号法律）赋予你确认处理和访问、更正、匿名化、封存或删除、数据可携、获知你的数据与谁共享、获知你可以不给予同意以及撤回同意的权利（第 18 条）。法律依据见“法律依据和保留期限”：个性化广告依据你的同意（第 7 条第 I 项），其他处理依据正当利益（第 7 条第 IX 项）。AdMob 和 Google Play 服务的数据可能在巴西境外处理，并适用“国际数据传输”中所述的保障措施（第 33 条）。与世界其他地方一样，除你发给我们的消息外，本应用不会在你的手机之外保存你的任何数据；如有任何请求，请发送邮件至 <a href="mailto:demual@gmail.com">demual@gmail.com</a>。你也可以向巴西国家数据保护局（ANPD）投诉。</p>
+
+<h2>未成年人</h2>
+<p>Seisazo 不面向 16 岁以下的未成年人。我们不会故意收集 16 岁以下未成年人的数据；AdMob 和 Google Play 服务发送的技术数据即上文所述的数据。</p>
+
+<h2>本政策的变更</h2>
+<p>如果本政策发生实质性变更，新版本将在同一地址发布，并注明新的更新日期。你随时可以在应用的设置中打开它。</p>
+
+<h2>许可</h2>
+<p>Seisazo 使用了 Flutter 等开源库、Google 的库，以及 Fraunces、Outfit 和 Patrick Hand 字体（SIL Open Font License 1.1 许可）。棋盘、棋子、骰子和音效均为 JR Soft 自制；音效以 CC0 1.0 许可发布。应用所使用的库及其许可可在应用的设置中查看。</p>
+
+<footer>
+<p>Seisazo · JR Soft（Javier Román Sáez）· <code>com.jrsoft.parchis</code> · 联系方式：<strong><a href="mailto:demual@gmail.com">demual@gmail.com</a></strong> · <a href="index.html#idiomas">其他语言</a></p>
+</footer>
+
+</body>
+</html>
